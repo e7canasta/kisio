@@ -1,0 +1,3 @@
+(dyn Fn(iceoryx2::service::static_config::StaticConfig, iceoryx2::port::port_identifiers::UniquePublisherId, iceoryx2::port::port_identifiers::UniqueSubscriberId) -> iceoryx2::port::DegrationAction + 'static)
+std::ptr::Unique<(dyn Fn(iceoryx2::service::static_config::StaticConfig, iceoryx2::port::port_identifiers::UniquePublisherId, iceoryx2::port::port_identifiers::UniqueSubscriberId) -> iceoryx2::port::DegrationAction + 'static)>
+Box<(dyn Fn(iceoryx2::service::static_config::StaticConfig, iceoryx2::port::port_identifiers::UniquePublisherId, iceoryx2::port::port_identifiers::UniqueSubscriberId) -> iceoryx2::port::DegrationAction + 'static)>

@@ -1,0 +1,4 @@
+iceoryx2_cal::zero_copy_connection::common::details::Receiver<iceoryx2_cal::dynamic_storage::posix_shared_memory::Storage<iceoryx2_cal::zero_copy_connection::common::details::SharedManagementData>>
+Arc<iceoryx2::port::details::publisher_connections::Connection<iceoryx2::service::ipc::Service>>
+iceoryx2_bb_container::queue::details::MetaQueue<Arc<iceoryx2::port::details::publisher_connections::Connection<iceoryx2::service::ipc::Service>>, iceoryx2_bb_elementary::owning_pointer::GenericOwningPointer>
+UnsafeCell<iceoryx2_bb_container::queue::details::MetaQueue<Arc<iceoryx2::port::details::publisher_connections::Connection<iceoryx2::service::ipc::Service>>, iceoryx2_bb_elementary::owning_pointer::GenericOwningPointer>>

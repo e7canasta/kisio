@@ -1,0 +1,20 @@
+[package]
+name = "mana-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "mana-vision"
+path = "src/main.rs"
+
+[dependencies]
+mana-core = { path = "../mana-core" }
+mana-models = { path = "../mana-models" }
+mana-engine = { path = "../mana-engine" }
+mana-io = { path = "../mana-io" }
+mana-viz = { path = "../mana-viz" }
+clap = { version = "4", features = ["derive"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+anyhow = "1"

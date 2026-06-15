@@ -1,0 +1,6 @@
+(dyn Fn(iceoryx2::service::static_config::StaticConfig, iceoryx2::port::port_identifiers::UniquePublisherId, iceoryx2::port::port_identifiers::UniqueSubscriberId) -> iceoryx2::port::DegrationAction + 'static)
+std::ptr::Unique<(dyn Fn(iceoryx2::service::static_config::StaticConfig, iceoryx2::port::port_identifiers::UniquePublisherId, iceoryx2::port::port_identifiers::UniqueSubscriberId) -> iceoryx2::port::DegrationAction + 'static)>
+Box<(dyn Fn(iceoryx2::service::static_config::StaticConfig, iceoryx2::port::port_identifiers::UniquePublisherId, iceoryx2::port::port_identifiers::UniqueSubscriberId) -> iceoryx2::port::DegrationAction + 'static)>
+iceoryx2::port::subscriber::Subscriber<iceoryx2::service::ipc::Service, mana_bus::payload::CriticalEventMsg, ()>
+hashbrown::raw::RawTable<(std::sync::Arc<str>, mana_bus::Subscriber<mana_bus::payload::CriticalEventMsg>)>
+hashbrown::map::HashMap<std::sync::Arc<str>, mana_bus::Subscriber<mana_bus::payload::CriticalEventMsg>, RandomState>

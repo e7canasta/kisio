@@ -1,0 +1,17 @@
+[package]
+name = "mana-monitor"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+mana-bus = { path = "../mana-bus" }
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+crossterm = "0.28"
+ratatui = "0.28"
+tracing = "0.1"
+
+[[bin]]
+name = "mana-monitor"
+path = "src/main.rs"
